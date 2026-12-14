@@ -12,3 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0699dadbcf21c51478ff84345dd57968, type: 3}
   m_Name: AutoDoomer
   m_EditorClassIdentifier: Assembly-CSharp::Upgrades
+  description: Adds Autoclicker
+  Object: {fileID: 8799332906917617701, guid: f9c8dc4deb0c47347a956fbe6005d10b, type: 3}
+  work: 0
