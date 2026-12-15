@@ -48,10 +48,4 @@ public class DoomClicker : MonoBehaviour
         StartCoroutine(DoSomething());
 
     }
-
-    public void DIE()
-    {
-        StartCoroutine(DoSomething());
-
-    }
 }
