@@ -4,9 +4,9 @@ using UnityEngine.Events;
 
 public enum UpgradeAction
 {
-    clicked,
-    upgraded,
-    reset
+    clickDoom,
+    upgradeClickSpeed,
+    upgradeClickAmount
 }
 public class UpgradeInvoker : MonoBehaviour
 {
@@ -15,21 +15,21 @@ public class UpgradeInvoker : MonoBehaviour
 
     public void Execute()
     {
-        DoomClicker doomClicker = GameObject.Find(GameManager)
-            .GetComponent<DoomClicker>();
+        GameManager doomClicker = GameObject.Find(GameManager)
+            .GetComponent<GameManager>();
 
         switch (selectedAction)
         {
-            case UpgradeAction.clicked:
-                doomClicker.clicked();
+            case UpgradeAction.clickDoom:
+                doomClicker.ClickSpeedTrack();
                 break;
 
-            case UpgradeAction.upgraded:
-                doomClicker.clicked();
+            case UpgradeAction.upgradeClickSpeed:
+                doomClicker.ClickSpeedTrack();
                 break;
 
-            case UpgradeAction.reset:
-                doomClicker.clicked();
+            case UpgradeAction.upgradeClickAmount:
+                doomClicker.ClickSpeedTrack();
                 break;
         }
     }
