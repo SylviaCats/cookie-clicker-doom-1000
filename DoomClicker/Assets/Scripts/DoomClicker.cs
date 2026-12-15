@@ -17,6 +17,20 @@ public class DoomClicker : MonoBehaviour
         StartCoroutine(DoSomething());
     }
 
+    public void ClickSpeedTrack()
+    {
+        if(clickSpeed >= 0.1f)
+        {
+            clickSpeed -= 0.1f;
+            Debug.Log(clickSpeed);
+        }
+        else
+        {
+            Debug.Log("cant decrease");
+            Debug.Log(clickSpeed);
+        }
+    }
+
     public void clicked()
     {
         score ++;

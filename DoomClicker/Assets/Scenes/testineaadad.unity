@@ -957,7 +957,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1785288999}
         m_TargetAssemblyTypeName: DoomClicker, Assembly-CSharp
-        m_MethodName: DIE
+        m_MethodName: ClickSpeedTrack
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
