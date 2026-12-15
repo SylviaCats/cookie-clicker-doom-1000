@@ -21,6 +21,8 @@ public class GameManager : MonoBehaviour
             Destroy(Instance);
         }
         Instance = this;
+
+        autoClick();
     }
 
     public void autoClick()
