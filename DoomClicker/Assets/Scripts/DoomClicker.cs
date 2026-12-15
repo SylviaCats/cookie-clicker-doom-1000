@@ -9,13 +9,16 @@ public class DoomClicker : MonoBehaviour
 {
     public TMP_Text ClickCounter;
     public Animator cookieAnimations;
-   
+    public int clickAmount = 1;
+
 
 
     public void clicked()
     {
-        GameManager.Instance.score ++;
-        ClickCounter.text = $"{GameManager.Instance.score}";
+        clickAmount += SaveData.saveData.multiplier;
+
+        SaveData.saveData.IntScore = clickAmount;
+        ClickCounter.text = $"{SaveData.saveData.IntScore}";
         cookieAnimations.Play("clicked", -1, 0);
 
     }

@@ -304,7 +304,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c901d834f4e333e44ace3b2de560c679, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gamemanger
-  score: 0
   clickSpeed: 2
   doomClicker: {fileID: 1715477734}
 --- !u!4 &458531489
@@ -1401,6 +1400,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoomClicker
   ClickCounter: {fileID: 595993394}
   cookieAnimations: {fileID: 1715477735}
+  clickAmount: 1
 --- !u!95 &1715477735
 Animator:
   serializedVersion: 7
@@ -1567,6 +1567,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SaveData
   IntScore: 0
+  multiplier: 1
   FloatScore: 0
   StringScore: 
   BoolScore: 0
