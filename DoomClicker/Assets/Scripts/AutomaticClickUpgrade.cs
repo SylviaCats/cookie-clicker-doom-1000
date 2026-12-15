@@ -8,11 +8,6 @@ public class AutomaticClickUpgrade : MonoBehaviour
     public GameObject autoclicker;
     public Transform Parent;
 
-    public void Start()
-    {
-
-    }
-
     IEnumerator DoSomething()
     {
 

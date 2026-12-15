@@ -225,9 +225,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1715477734}
-        m_TargetAssemblyTypeName: DoomClicker, Assembly-CSharp
-        m_MethodName: ClickSpeedTrack
+      - m_Target: {fileID: 916859922}
+        m_TargetAssemblyTypeName: Gamemanger, Assembly-CSharp
+        m_MethodName: autoClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -929,6 +929,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1090162423}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &916859921
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 916859923}
+  - component: {fileID: 916859922}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &916859922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 916859921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c901d834f4e333e44ace3b2de560c679, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gamemanger
+  score: 0
+  clickSpeed: 2
+  doomClicker: {fileID: 1715477734}
+--- !u!4 &916859923
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 916859921}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1008.12256, y: 551.96265, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1090162419
 GameObject:
   m_ObjectHideFlags: 0
@@ -1225,9 +1272,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoomClicker
   ClickCounter: {fileID: 595993394}
-  score: 0
   cookieAnimations: {fileID: 1715477735}
-  clickSpeed: 2
+  gameManager: {fileID: 916859922}
 --- !u!95 &1715477735
 Animator:
   serializedVersion: 7
@@ -1372,3 +1418,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1090162423}
   - {fileID: 707336596}
+  - {fileID: 916859923}
