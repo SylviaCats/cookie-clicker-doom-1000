@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   selectedAction: 1
-  GameManager: Doom
+  GameManager: GameManager
 --- !u!1 &4616418744131392249
 GameObject:
   m_ObjectHideFlags: 0
