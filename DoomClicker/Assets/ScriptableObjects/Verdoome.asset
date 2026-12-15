@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee1fa8e4d0e188049b8b544d95d9a071, type: 3}
+  m_Name: Verdoome
+  m_EditorClassIdentifier: Assembly-CSharp::Upgrades
+  description: autoclick
+  Object: {fileID: 3552954438494347804, guid: f9c8dc4deb0c47347a956fbe6005d10b, type: 3}
+  work: 0
