@@ -1,9 +1,10 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class SaveData : MonoBehaviour
 {
     public int IntScore;
-    public int multiplier = 1;
+    public int multiplier = 5;
     public float FloatScore;
     public string StringScore;
     public bool BoolScore;

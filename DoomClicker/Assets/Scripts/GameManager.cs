@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using TMPro;
+using Unity.Mathematics;
 using Unity.VisualScripting;
 using Unity.VisualScripting.ReorderableList;
 using UnityEngine;
@@ -21,7 +22,7 @@ public class GameManager : MonoBehaviour
         }
         Instance = this;
 
-        autoClick();
+        
     }
 
     public void autoClick()
@@ -29,7 +30,7 @@ public class GameManager : MonoBehaviour
         StartCoroutine(DoSomething());
     }
 
-    IEnumerator DoSomething()
+    public IEnumerator DoSomething()
     {
 
         doomClicker.clicked();
